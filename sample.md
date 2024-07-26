@@ -1,1 +1,1 @@
-This is a Sample file to check the behaviour of ruby-git.
+ruby-gitの挙動を確認するために作成された、サンプルファイルです。
